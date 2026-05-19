@@ -1,0 +1,14 @@
+{
+  "default": {
+    "name": "default",
+    "description": "Existing Chroma collection discovered automatically",
+    "created_at": "2026-05-19T21:17:09.946750",
+    "doc_count": 0
+  },
+  "langchain": {
+    "name": "langchain",
+    "description": "Existing Chroma collection discovered automatically",
+    "created_at": "2026-05-19T21:17:10.015516",
+    "doc_count": 200
+  }
+}

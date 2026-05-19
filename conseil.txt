@@ -1,0 +1,5 @@
+collection dans chromadb 
+Template de prompt 
+interface graphique
+reranking and indexing 
+fonctionalite ( resume ou chercher web)
